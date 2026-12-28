@@ -48,7 +48,7 @@ computer voices are easier than yours in a room with noise: take it as an order 
 | The lecture | 89 % | 94 % | 89 % |
 | Right names and terms | 59 of 76 | 66 of 76 | 64 of 76 |
 | … in the Chinese sentences | 22 of 28 | 26 of 28 | 27 of 28 |
-| Time for a sentence of 4 s | 0.1 s | 0.7 s | 5.3 s |
+| Time for a sentence of 5 s | 0.1 s | 0.8 s | 5.3 s |
 | … of 6 s, on two processors | 0.25 s | 2.4 s | 22 s |
 | Five minutes in one recording | 12 s | 29 s | 74 s |
 | Memory while it hears | 0.1 to 0.2 GB | 1.4 GB | 1.1 GB |
