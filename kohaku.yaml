@@ -2,7 +2,7 @@ name: kt-tinyasr
 version: "0.1.0"
 description: "Speak into the message box with TinyASR: 75 languages, about 35 MB each, on this computer without a graphics card."
 framework: ">=3.0.0"
-license: "Apache-2.0 AND GPL-3.0-or-later"
+license: GPL-3.0-or-later
 tags: [voice, speech]
 
 voice_services:

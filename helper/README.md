@@ -45,5 +45,5 @@ The result is `target/release/tinyasr-pipe`. `vendor/tinyasr` is the source of t
 
 ## Licence
 
-GNU General Public License, version 3 or later: [LICENSE](LICENSE). Who made what: [NOTICE.md](NOTICE.md).
+GNU General Public License, version 3 or later: [LICENSE](../LICENSE). Who made what: [NOTICE.md](../NOTICE.md).
 This folder is the complete source of the programs in `bin/`.

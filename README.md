@@ -59,20 +59,19 @@ ones. In Chinese the sentences around the English words come out well; the Engli
 it fails: "Docker" became "扎克爾", "diff" became "Different". Without a language given it found the
 right one in all forty recordings, among Chinese, English, Russian, Ukrainian, French and German.
 
-## Two parts, two licences
+## Licence
 
-| Part | What it is | Licence |
-|---|---|---|
-| `helper/` | `tinyasr-pipe`, a program that runs on its own and contains TinyASR; its source, the source of TinyASR, and the built programs in `helper/bin/` | [GPL-3.0-or-later](helper/LICENSE) |
-| everything else | the part that KohakuTerrarium loads: starts that program, fetches the models, shows the settings | [Apache-2.0](LICENSE) |
-| the models, not contained | fetched from [Hugging Face](https://huggingface.co/TelegramMessenger/TinyASR) when you press **Download** | GPL-3.0-or-later |
+The whole package is free software under the [GNU General Public License, version 3 or later](LICENSE),
+as TinyASR is. Whoever passes it on, passes on its source with it: it is all here, that of TinyASR
+and of the built programs in `helper/`.
 
-The two parts share no code and no memory. They talk through pipes in the way
-[helper/README.md](helper/README.md) describes, and `tinyasr-pipe` serves any other program as well.
-Whoever passes `helper/` on, passes on its source with it: it is all in that folder.
+TinyASR is by Dmytro Karaush. Its models are not in the package: they come from
+[Hugging Face](https://huggingface.co/TelegramMessenger/TinyASR) when you press **Download**, under
+the same licence. TinyASR uses Silero VAD (MIT) to tell speech from silence. Who made what, with the
+licence texts: [NOTICE.md](NOTICE.md).
 
-TinyASR is by Dmytro Karaush. It uses Silero VAD (MIT) to tell speech from silence. Who made what,
-with the licence texts: [helper/NOTICE.md](helper/NOTICE.md).
+TinyASR runs in a program of its own, `tinyasr-pipe`. KohakuTerrarium starts it and talks to it
+through pipes, as [helper/README.md](helper/README.md) describes; any other program can do the same.
 
 ## For those who change it
 
