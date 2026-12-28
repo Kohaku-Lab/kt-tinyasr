@@ -1,0 +1,20 @@
+{
+  "lead": "KohakuTerrarium writes down what you say with a program on the computer it runs on. Nothing you say leaves that computer, and no graphics card is needed.",
+  "hears": "What you say is written down by TinyASR",
+  "hearsNot": "Another model writes down what you say",
+  "choose": "Use TinyASR",
+  "none": "Download a language to begin.",
+  "yours": "For you",
+  "all": "All languages",
+  "download": "Download",
+  "resume": "Go on",
+  "stop": "Stop",
+  "remove": "Delete",
+  "arriving": "{done} of {size}",
+  "ready": "Ready",
+  "failed": "The download broke off: {error}",
+  "noProgram": "There is no program for this kind of computer yet. The README of the package says how to build it.",
+  "admin": "Only an administrator may change this.",
+  "wrong": "That did not work: {error}",
+  "licence": "TinyASR, its models included, is by Dmytro Karaush and stands under the {licence}. Models: {page}"
+}

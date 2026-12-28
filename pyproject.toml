@@ -1,0 +1,12 @@
+# Settings of the tools alone: `kt install` reads kohaku.yaml, and nothing is built from here.
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["helper"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B"]

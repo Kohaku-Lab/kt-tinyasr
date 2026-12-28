@@ -1,0 +1,20 @@
+{
+  "lead": "Was du sagst, schreibt ein Programm auf dem Computer auf, auf dem KohakuTerrarium läuft. Nichts davon verlässt diesen Computer, und eine Grafikkarte ist nicht nötig.",
+  "hears": "Was du sagst, schreibt TinyASR auf",
+  "hearsNot": "Was du sagst, schreibt ein anderes Modell auf",
+  "choose": "TinyASR verwenden",
+  "none": "Lade zuerst eine Sprache herunter.",
+  "yours": "Für dich",
+  "all": "Alle Sprachen",
+  "download": "Herunterladen",
+  "resume": "Fortsetzen",
+  "stop": "Anhalten",
+  "remove": "Löschen",
+  "arriving": "{done} von {size}",
+  "ready": "Bereit",
+  "failed": "Der Download ist abgebrochen: {error}",
+  "noProgram": "Für diese Art von Computer gibt es noch kein fertiges Programm. Wie man es baut, steht in der README des Pakets.",
+  "admin": "Das kann nur jemand mit Administratorrechten ändern.",
+  "wrong": "Das hat nicht geklappt: {error}",
+  "licence": "TinyASR ist mitsamt den Modellen von Dmytro Karaush und steht unter der {licence}. Modelle: {page}"
+}

@@ -1,0 +1,20 @@
+{
+  "lead": "말한 내용은 KohakuTerrarium이 실행되는 컴퓨터에서 바로 글로 바뀝니다. 음성은 그 컴퓨터를 떠나지 않으며 그래픽 카드도 필요 없습니다.",
+  "hears": "지금은 TinyASR가 말을 글로 옮깁니다",
+  "hearsNot": "지금은 다른 모델이 말을 글로 옮깁니다",
+  "choose": "TinyASR 사용",
+  "none": "먼저 언어를 하나 다운로드하세요.",
+  "yours": "추천",
+  "all": "모든 언어",
+  "download": "다운로드",
+  "resume": "이어받기",
+  "stop": "중지",
+  "remove": "삭제",
+  "arriving": "{done} / {size}",
+  "ready": "사용 가능",
+  "failed": "다운로드가 중단되었습니다: {error}",
+  "noProgram": "이 종류의 컴퓨터에서 쓸 프로그램이 아직 없습니다. 빌드 방법은 패키지의 README에 있습니다.",
+  "admin": "관리자만 바꿀 수 있습니다.",
+  "wrong": "실패했습니다: {error}",
+  "licence": "TinyASR는 모델을 포함해 Dmytro Karaush의 작품이며 {licence} 라이선스를 따릅니다. 모델: {page}"
+}

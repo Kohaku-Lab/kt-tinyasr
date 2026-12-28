@@ -1,0 +1,49 @@
+# Builds the program that hears for every system. The results are put into helper/bin/ by hand.
+name: helper
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: [helper/**, .github/workflows/helper.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { system: win-amd64, runs-on: windows-2025, target: x86_64-pc-windows-msvc }
+          # musl: one program for every Linux, however old its libraries are.
+          - { system: linux-amd64, runs-on: ubuntu-24.04, target: x86_64-unknown-linux-musl }
+          - { system: linux-arm64, runs-on: ubuntu-24.04-arm, target: aarch64-unknown-linux-musl }
+          - { system: mac-arm64, runs-on: macos-15, target: aarch64-apple-darwin }
+          - { system: mac-amd64, runs-on: macos-15-intel, target: x86_64-apple-darwin }
+    runs-on: ${{ matrix.runs-on }}
+    env:
+      MACOSX_DEPLOYMENT_TARGET: "11.0"
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v6
+      - run: rustup target add ${{ matrix.target }}
+      - run: cargo build --release --locked --target ${{ matrix.target }}
+        working-directory: helper
+      - name: Put it where the package looks for it
+        run: |
+          mkdir -p "helper/bin/${{ matrix.system }}"
+          cp helper/target/${{ matrix.target }}/release/tinyasr-pipe* "helper/bin/${{ matrix.system }}/"
+          rm -f helper/bin/${{ matrix.system }}/*.d helper/bin/${{ matrix.system }}/*.pdb
+          "helper/bin/${{ matrix.system }}/tinyasr-pipe" --version
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install --pre "kohakuterrarium>=3.0.0rc1" pytest pytest-asyncio
+      - run: python -m pytest -q
+      - uses: actions/upload-artifact@v5
+        with:
+          name: tinyasr-pipe-${{ matrix.system }}
+          path: helper/bin/${{ matrix.system }}

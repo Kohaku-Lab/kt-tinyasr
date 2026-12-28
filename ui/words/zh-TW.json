@@ -1,0 +1,20 @@
+{
+  "lead": "你說的話，由執行 KohakuTerrarium 的那台電腦自己寫成文字。聲音不會離開那台電腦，也不需要顯示卡。",
+  "hears": "現在由 TinyASR 把你說的話寫成文字",
+  "hearsNot": "現在由另一個模型把你說的話寫成文字",
+  "choose": "改用 TinyASR",
+  "none": "先下載一種語言就能開始。",
+  "yours": "適合你的",
+  "all": "所有語言",
+  "download": "下載",
+  "resume": "繼續下載",
+  "stop": "停止",
+  "remove": "刪除",
+  "arriving": "{done} / {size}",
+  "ready": "可以使用",
+  "failed": "下載中斷：{error}",
+  "noProgram": "這種電腦還沒有現成的程式。套件的 README 寫了自己編譯的方法。",
+  "admin": "只有管理員可以更改。",
+  "wrong": "沒有成功：{error}",
+  "licence": "TinyASR 連同模型都是 Dmytro Karaush 的作品，採用 {licence} 授權。模型來源：{page}"
+}

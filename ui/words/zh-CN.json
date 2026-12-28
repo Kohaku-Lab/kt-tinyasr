@@ -1,0 +1,20 @@
+{
+  "lead": "你说的话由运行 KohakuTerrarium 的那台电脑自己转成文字。声音不会离开那台电脑，也不需要显卡。",
+  "hears": "现在由 TinyASR 把你说的话转成文字",
+  "hearsNot": "现在由另一个模型把你说的话转成文字",
+  "choose": "改用 TinyASR",
+  "none": "先下载一种语言即可开始。",
+  "yours": "适合你的",
+  "all": "所有语言",
+  "download": "下载",
+  "resume": "继续下载",
+  "stop": "停止",
+  "remove": "删除",
+  "arriving": "{done} / {size}",
+  "ready": "可以使用",
+  "failed": "下载中断：{error}",
+  "noProgram": "这种电脑还没有现成的程序。软件包的 README 里写了自己编译的方法。",
+  "admin": "只有管理员可以更改。",
+  "wrong": "没有成功：{error}",
+  "licence": "TinyASR 连同模型都是 Dmytro Karaush 的作品，采用 {licence} 许可证。模型来源：{page}"
+}

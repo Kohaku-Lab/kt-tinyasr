@@ -1,0 +1,20 @@
+{
+  "lead": "話した内容は、KohakuTerrarium が動いているコンピューターの中で文字になります。音声が外に出ることはなく、グラフィックボードも要りません。",
+  "hears": "いまは TinyASR が文字にしています",
+  "hearsNot": "いまは別のモデルが文字にしています",
+  "choose": "TinyASR を使う",
+  "none": "まず言語を 1 つダウンロードしてください。",
+  "yours": "おすすめ",
+  "all": "すべての言語",
+  "download": "ダウンロード",
+  "resume": "続きから",
+  "stop": "中止",
+  "remove": "削除",
+  "arriving": "{done} / {size}",
+  "ready": "使えます",
+  "failed": "ダウンロードが中断しました: {error}",
+  "noProgram": "この種類のコンピューター用のプログラムはまだありません。ビルド方法はパッケージの README にあります。",
+  "admin": "変更できるのは管理者だけです。",
+  "wrong": "うまくいきませんでした: {error}",
+  "licence": "TinyASR はモデルも含めて Dmytro Karaush の作品で、ライセンスは {licence} です。モデル: {page}"
+}

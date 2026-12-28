@@ -1,0 +1,17 @@
+[package]
+name = "tinyasr-pipe"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Speech recognition with tinyasr for other programs: requests on stdin, answers on stdout."
+publish = false
+
+[dependencies]
+tinyasr = { path = "vendor/tinyasr" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
