@@ -36,7 +36,7 @@ finds the result there.
 Thirty sentences about programming, ten each in Chinese as spoken in Taiwan with English words in
 between, in English and in German, read by computer voices without noise; and ten short pieces of a
 real lecture in Chinese with English terms. All on the same computer (Windows), on its processor
-alone, and each model was told KohakuTerrarium's names (28 December 2026). This is a small set, and
+alone, and each model was told KohakuTerrarium's names (29 December 2026). This is a small set, and
 computer voices are easier than yours in a room with noise: take it as an order of size.
 
 | | TinyASR | Qwen3-ASR 0.6B Taiwan | Whisper large v3 turbo |
@@ -48,9 +48,9 @@ computer voices are easier than yours in a room with noise: take it as an order 
 | The lecture | 89 % | 94 % | 89 % |
 | Right names and terms | 59 of 76 | 66 of 76 | 64 of 76 |
 | … in the Chinese sentences | 22 of 28 | 26 of 28 | 27 of 28 |
-| Time for a sentence of 5 s | 0.1 s | 0.8 s | 5.3 s |
-| … of 6 s, on two processors | 0.25 s | 2.4 s | 22 s |
-| Five minutes in one recording | 12 s | 29 s | 74 s |
+| Time for a sentence of 5 s | 0.1 s | 0.7 s | 5.3 s |
+| … of 6 s, on two processors | 0.2 s | 1.9 s | 21 s |
+| Five minutes in one recording | 13 s | 28 s | 74 s |
 | Memory while it hears | 0.1 to 0.2 GB | 1.4 GB | 1.1 GB |
 | Download | 43 MB, 32 to 39 MB for each further one | 829 MB | 565 MB |
 
