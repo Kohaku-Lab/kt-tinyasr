@@ -6,7 +6,8 @@ seven of them, no graphics card. What you say stays on the computer that runs Ko
 
 ## From installing to speaking
 
-1. Install the package: `kt install <address or folder>`, or **Library → Install from source**.
+1. Install the package: `kt install @kt-tinyasr`, or **Library** in the page. It needs
+   KohakuTerrarium 3.0.
 2. **Settings → TinyASR**: press **Download** at your language. The first download brings 6 MB more,
    which all languages share.
 3. Press the microphone in the message box and speak.
@@ -64,6 +65,10 @@ right one in all forty recordings, among Chinese, English, Russian, Ukrainian, F
 The whole package is free software under the [GNU General Public License, version 3 or later](LICENSE),
 as TinyASR is. Whoever passes it on, passes on its source with it: it is all here, that of TinyASR
 and of the built programs in `helper/`.
+
+As an additional permission under section 7 of the GNU GPL, version 3, the files outside `helper/`
+may be combined with [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium) and conveyed
+together with it, whatever its licence.
 
 TinyASR is by Dmytro Karaush. Its models are not in the package: they come from
 [Hugging Face](https://huggingface.co/TelegramMessenger/TinyASR) when you press **Download**, under

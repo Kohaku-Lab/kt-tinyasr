@@ -1,6 +1,9 @@
 # What is in this package
 
 - **kt-tinyasr**, all that is not named below: by the authors of kt-tinyasr, GPL-3.0-or-later.
+  As an additional permission under section 7 of the GNU GPL, version 3, the files outside `helper/`
+  may be combined with [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium) and conveyed
+  together with it, whatever its licence.
 
 - **tinyasr**, the recognizer, `helper/vendor/tinyasr` and in the built programs: by Dmytro Karaush and contributors,
   <https://github.com/dkaraush/tinyasr>, GPL-3.0-or-later.
