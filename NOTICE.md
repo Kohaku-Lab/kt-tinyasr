@@ -9,6 +9,8 @@
   <https://github.com/dkaraush/tinyasr>, GPL-3.0-or-later.
 - **The Rust standard library**, in the built programs of `helper/bin`: by the Rust project,
   <https://github.com/rust-lang/rust>, MIT or Apache-2.0.
+- **musl**, the C library in the built programs for Linux: by Rich Felker and contributors,
+  <https://musl.libc.org>, MIT.
 
 # What it reads and does not contain
 

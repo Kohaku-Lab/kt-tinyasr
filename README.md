@@ -28,9 +28,9 @@ input**, chooses it.
   with the last one everything. Delete them before you uninstall the package.
 - `HF_ENDPOINT` names a mirror of Hugging Face. Each file is compared with its SHA-256.
 
-It runs on Windows (x64). For Linux and macOS the program is built by
-`.github/workflows/helper.yml`, or by yourself: `cargo build --release` in `helper/`; the package
-finds the result there.
+It runs on Windows (x64), Linux and macOS (Intel and ARM). The programs in `helper/bin` are built by
+`.github/workflows/helper.yml`; one you build yourself with `cargo build --release` in `helper/` is used
+where none of them fits.
 
 ## How good it is
 
