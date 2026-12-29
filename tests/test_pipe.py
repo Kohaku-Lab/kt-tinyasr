@@ -25,11 +25,9 @@ print(child.pid, flush=True); time.sleep(60)
 
 def _runs(pid: int) -> bool:
     if os.name != "nt":
-        try:
-            os.kill(pid, 0)
-        except ProcessLookupError:
-            return False
-        return True
+        # One that ended stays listed, as "Z", until who started it asks for its end.
+        said = subprocess.run(["ps", "-o", "stat=", "-p", str(pid)], capture_output=True, text=True)
+        return bool(said.stdout.strip()) and not said.stdout.strip().startswith("Z")
     said = subprocess.run(
         ["tasklist", "/FI", f"PID eq {pid}", "/NH"], capture_output=True, text=True
     ).stdout
